@@ -1,45 +1,6 @@
-## API : System ping
-### คำอธิบาย
-Check all internal database connection			
-
-### URL : /v1/system/ping				
-### METHOD: GET
-
-#### Request
-##### Header
-```json
-{
-    "accept": "application/json"
-}
-```
-
-#### Response
-##### Header
-```json
-{
-    "content-type": "application/json",
-}
-```
-
-##### Body
-```json
-// Success (status code: 200)
-{
-    "message" : "success"
-}
-```
-
-#### Error response
-```json
-// Failed (status code: )
-{
-    "message" : "fail"
-}
-```
-
 ## API: Get Detail
 ### คำอธิบาย
-
+ดึงข้อมูลรายละเอียดของลูก user
 
 ### URL: /v1/:customer_number
 ### METHOD: POST
@@ -93,3 +54,42 @@ Check all internal database connection
 |---------|----------|--------|
 | name | string | ชื่อ |
 | age | int | อายุ |
+
+## API : System ping
+### คำอธิบาย
+Check all internal database connection			
+
+### URL : /v1/system/ping				
+### METHOD: GET
+
+#### Request
+##### Header
+```json
+{
+    "accept": "application/json"
+}
+```
+
+#### Response
+##### Header
+```json
+{
+    "content-type": "application/json",
+}
+```
+
+##### Body
+```json
+// Success (status code: 200)
+{
+    "message" : "success"
+}
+```
+
+#### Error response
+```json
+// Failed (status code: )
+{
+    "message" : "fail"
+}
+```
